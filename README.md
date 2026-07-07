@@ -1,4 +1,4 @@
-# Neha M - 3D Developer Portfolio
+# Neha M - Portfolio
 
 This is a premium, interactive **3D Developer Portfolio** built using **React**, **Three.js (React Three Fiber & Drei)**, **Tailwind CSS v4**, and **Framer Motion**.
 
