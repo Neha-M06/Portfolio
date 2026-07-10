@@ -39,7 +39,7 @@ function TiltCard({ children, colorGlow }) {
       }}
     >
       {/* Background glow circle that follows the cursor or stays centered */}
-      <div 
+      <div
         className="absolute w-24 h-24 rounded-full blur-[30px] opacity-0 group-hover:opacity-40 transition-opacity duration-300 pointer-events-none"
         style={{
           background: colorGlow,
@@ -48,10 +48,10 @@ function TiltCard({ children, colorGlow }) {
           transform: 'translate(-50%, -50%)',
         }}
       />
-      
+
       {/* Inner Content with Z-index translation */}
-      <div 
-        style={{ transform: 'translateZ(40px)', transformStyle: 'preserve-3d' }} 
+      <div
+        style={{ transform: 'translateZ(40px)', transformStyle: 'preserve-3d' }}
         className="flex flex-col items-center justify-center gap-3 relative z-10 w-full"
       >
         {children}
@@ -94,7 +94,7 @@ export default function Skills() {
       <div className="absolute top-[10%] left-[50%] -translate-x-1/2 w-[450px] h-[450px] rounded-full bg-primary/5 blur-[120px] pointer-events-none" />
 
       <div className="max-w-6xl mx-auto px-6 relative z-10">
-        
+
         {/* Section Heading */}
         <div className="text-center mb-16">
           <h2 className="text-3xl md:text-4xl font-heading font-extrabold text-white tracking-tight">
@@ -130,9 +130,9 @@ export default function Skills() {
               </div>
               <div className="flex flex-wrap gap-4">
                 {[
-                  { name: 'Java',       icon: <FaJava size={34} />, color: '#E76F51' },
-                  { name: 'C',          icon: <SiC    size={32} />, color: '#00599C' },
-                  { name: 'JavaScript', icon: <FaJs   size={34} />, color: '#F7DF1E' },
+                  { name: 'Java', icon: <FaJava size={34} />, color: '#E76F51' },
+                  { name: 'C', icon: <SiC size={32} />, color: '#00599C' },
+                  { name: 'JavaScript', icon: <FaJs size={34} />, color: '#F7DF1E' },
                 ].map((s) => (
                   <div
                     key={s.name}
@@ -155,9 +155,9 @@ export default function Skills() {
               </div>
               <div className="flex flex-wrap gap-4">
                 {[
-                  { name: 'HTML',    icon: <FaHtml5    size={34} />, color: '#E34F26' },
-                  { name: 'CSS',     icon: <FaCss3Alt  size={34} />, color: '#1572B6' },
-                  { name: 'Flutter', icon: <SiFlutter  size={32} />, color: '#02569B' },
+                  { name: 'HTML', icon: <FaHtml5 size={34} />, color: '#E34F26' },
+                  { name: 'CSS', icon: <FaCss3Alt size={34} />, color: '#1572B6' },
+                  { name: 'Flutter', icon: <SiFlutter size={32} />, color: '#02569B' },
                 ].map((s) => (
                   <div
                     key={s.name}
@@ -203,8 +203,8 @@ export default function Skills() {
               </div>
               <div className="flex flex-wrap gap-4">
                 {[
-                  { name: 'Git',    icon: <FaGitAlt  size={34} />, color: '#F05032' },
-                  { name: 'GitHub', icon: <FaGithub  size={34} />, color: '#FFFFFF' },
+                  { name: 'Git', icon: <FaGitAlt size={34} />, color: '#F05032' },
+                  { name: 'GitHub', icon: <FaGithub size={34} />, color: '#FFFFFF' },
                   { name: 'VSCode', icon: <VscVscode size={32} />, color: '#007ACC' },
                 ].map((s) => (
                   <div
@@ -224,7 +224,8 @@ export default function Skills() {
         </motion.div>
 
         {/* ── All Skills Grid ── */}
-        <motion.div 
+
+        {/*<motion.div
           variants={containerVariants}
           initial="hidden"
           whileInView="visible"
@@ -247,7 +248,7 @@ export default function Skills() {
             </motion.div>
           ))}
         </motion.div>
-
+        */}
       </div>
     </section>
   );
