@@ -66,7 +66,7 @@ export default function About() {
                 <h3 className="text-xl font-heading font-semibold">My Biography</h3>
               </div>
               <p className="text-gray-300 leading-relaxed mb-6">
-                I am a final-year Computer Science and Engineering undergraduate student at <strong className="text-white">JSS Science and Technology University</strong> in Mysore. Passionate about software architecture, I love building applications that solve real-world problems. My interest spans full stack web development (MERN stack), mobile app design (Flutter & Firebase), and practical machine learning applications.
+                I am a final-year Computer Science and Engineering undergraduate student at <strong className="text-white">JSS Science and Technology University</strong> in Mysore. Passionate about software architecture, I love building applications that solve real-world problems. My interests span web development, practical machine learning applications, and designing clean, user-focused software systems.
               </p>
               <p className="text-gray-300 leading-relaxed">
                 During my academic journey, I have served as class representative for three consecutive years. This experience has honed my communication, management, and organizational skills, allowing me to act as an effective liaison and foster a collaborative workspace among peers.

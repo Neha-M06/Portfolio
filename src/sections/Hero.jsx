@@ -1,7 +1,6 @@
 import { useState, useEffect } from 'react';
 import { motion } from 'framer-motion';
 import { FaGithub, FaLinkedin, FaEnvelope, FaDownload, FaArrowDown } from 'react-icons/fa';
-import Computer3D from '../components/Computer3D';
 
 function TypingText({ texts, speed = 80, delay = 1500 }) {
   const [index, setIndex] = useState(0);
@@ -40,12 +39,24 @@ function TypingText({ texts, speed = 80, delay = 1500 }) {
   );
 }
 
+function AnimatedLine({ children, delay = 0, color = 'text-gray-300' }) {
+  return (
+    <motion.p
+      initial={{ opacity: 0, x: -10 }}
+      animate={{ opacity: 1, x: 0 }}
+      transition={{ duration: 0.4, delay }}
+      className={`${color} text-sm font-mono`}
+    >
+      {children}
+    </motion.p>
+  );
+}
+
 export default function Hero() {
   const titles = [
     "Computer Science Engineer",
-    "MERN Stack Developer",
-    "Flutter Mobile Developer",
-    "AI & ML Enthusiast"
+    "AI & ML Enthusiast",
+    "Software Developer"
   ];
 
   return (
@@ -160,14 +171,61 @@ export default function Hero() {
           </motion.div>
         </div>
 
-        {/* 3D Model Display */}
+        {/* Animated Code Card */}
         <div className="lg:col-span-5 w-full order-1 lg:order-2">
           <motion.div
-            initial={{ opacity: 0, scale: 0.8 }}
-            animate={{ opacity: 1, scale: 1 }}
-            transition={{ duration: 0.8 }}
+            initial={{ opacity: 0, scale: 0.85, y: 30 }}
+            animate={{ opacity: 1, scale: 1, y: 0 }}
+            transition={{ duration: 0.9, ease: 'easeOut' }}
+            className="relative"
           >
-            <Computer3D />
+            {/* Glow behind card */}
+            <div className="absolute inset-0 rounded-2xl bg-gradient-to-br from-primary/20 to-secondary/20 blur-2xl scale-110 pointer-events-none" />
+
+            {/* Terminal card */}
+            <div className="relative glass-card rounded-2xl overflow-hidden border border-white/10 shadow-2xl">
+              {/* Terminal top bar */}
+              <div className="flex items-center gap-2 px-4 py-3 bg-white/5 border-b border-white/5">
+                <span className="w-3 h-3 rounded-full bg-red-500/80" />
+                <span className="w-3 h-3 rounded-full bg-yellow-400/80" />
+                <span className="w-3 h-3 rounded-full bg-green-500/80" />
+                <span className="ml-3 text-xs text-gray-400 font-mono">neha@portfolio ~ /projects</span>
+              </div>
+
+              {/* Terminal body */}
+              <div className="p-6 font-mono text-sm leading-relaxed space-y-2">
+                <AnimatedLine delay={0.2} color="text-gray-500">$ whoami</AnimatedLine>
+                <AnimatedLine delay={0.6} color="text-primary">Neha M — Computer Science Engineer</AnimatedLine>
+                <AnimatedLine delay={1.1} color="text-gray-500">$ skills --list</AnimatedLine>
+                <AnimatedLine delay={1.5} color="text-green-400">► Java, C, JavaScript, HTML, CSS</AnimatedLine>
+                <AnimatedLine delay={2.0} color="text-green-400">► MySQL, Git, Firebase</AnimatedLine>
+                <AnimatedLine delay={2.5} color="text-gray-500">$ interests</AnimatedLine>
+                <AnimatedLine delay={2.9} color="text-secondary">► AI & ML  •  Web Dev  •  Open Source</AnimatedLine>
+                <AnimatedLine delay={3.4} color="text-gray-500">$ status</AnimatedLine>
+                <AnimatedLine delay={3.8} color="text-yellow-400">✦ Open to opportunities &amp; collaborations</AnimatedLine>
+                <motion.span
+                  animate={{ opacity: [1, 0, 1] }}
+                  transition={{ repeat: Infinity, duration: 1 }}
+                  className="inline-block w-2 h-4 bg-primary ml-1 align-middle"
+                />
+              </div>
+            </div>
+
+            {/* Floating badge decorations */}
+            <motion.div
+              animate={{ y: [0, -8, 0] }}
+              transition={{ repeat: Infinity, duration: 3, ease: 'easeInOut' }}
+              className="absolute -top-4 -right-4 px-3 py-1.5 glass-card rounded-xl text-xs font-semibold text-primary border border-primary/30 shadow-lg"
+            >
+              🎓 B.E. CSE
+            </motion.div>
+            <motion.div
+              animate={{ y: [0, 8, 0] }}
+              transition={{ repeat: Infinity, duration: 3.5, ease: 'easeInOut', delay: 0.5 }}
+              className="absolute -bottom-4 -left-4 px-3 py-1.5 glass-card rounded-xl text-xs font-semibold text-secondary border border-secondary/30 shadow-lg"
+            >
+              ⚡ JSS STU, Mysore
+            </motion.div>
           </motion.div>
         </div>
 
