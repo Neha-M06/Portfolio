@@ -33,13 +33,13 @@ export default function About() {
 
   return (
     <section id="about" className="py-20 relative overflow-hidden bg-[#07070d]/50">
-      
+
       {/* Visual background details */}
       <div className="absolute top-[30%] right-[-10%] w-[250px] h-[250px] rounded-full bg-secondary/5 blur-[80px] pointer-events-none" />
       <div className="absolute bottom-[20%] left-[-10%] w-[250px] h-[250px] rounded-full bg-primary/5 blur-[80px] pointer-events-none" />
 
       <div className="max-w-6xl mx-auto px-6 relative z-10">
-        
+
         {/* Section Heading */}
         <div className="text-center mb-16">
           <h2 className="text-3xl md:text-4xl font-heading font-extrabold text-white tracking-tight">
@@ -48,7 +48,7 @@ export default function About() {
           <div className="w-16 h-[3px] bg-gradient-to-r from-primary to-secondary mx-auto mt-3 rounded-full" />
         </div>
 
-        <motion.div 
+        <motion.div
           variants={containerVariants}
           initial="hidden"
           whileInView="visible"
@@ -56,8 +56,8 @@ export default function About() {
           className="grid grid-cols-1 lg:grid-cols-12 gap-10 items-stretch"
         >
           {/* Biography Column */}
-          <motion.div 
-            variants={itemVariants} 
+          <motion.div
+            variants={itemVariants}
             className="lg:col-span-7 flex flex-col justify-between glass-card p-8 rounded-2xl"
           >
             <div>
@@ -66,7 +66,7 @@ export default function About() {
                 <h3 className="text-xl font-heading font-semibold">My Biography</h3>
               </div>
               <p className="text-gray-300 leading-relaxed mb-6">
-                I am a final-year Computer Science and Engineering undergraduate student at <strong className="text-white">JSS Science and Technology University</strong> in Mysore. Passionate about software architecture, I love building applications that solve real-world problems. My interests span web development, practical machine learning applications, and designing clean, user-focused software systems.
+                I'm a Computer Science and Engineering graduate from <strong className="text-white">JSS Science and Technology University</strong> in Mysore. Passionate about software architecture, I love building applications that solve real-world problems. My interests span web development, practical machine learning applications, and designing clean, user-focused software systems.
               </p>
               <p className="text-gray-300 leading-relaxed">
                 During my academic journey, I have served as class representative for three consecutive years. This experience has honed my communication, management, and organizational skills, allowing me to act as an effective liaison and foster a collaborative workspace among peers.
@@ -108,9 +108,9 @@ export default function About() {
 
           {/* Skills & Languages Column */}
           <div className="lg:col-span-5 flex flex-col gap-6">
-            
+
             {/* Soft Skills */}
-            <motion.div 
+            <motion.div
               variants={itemVariants}
               className="glass-card p-6 rounded-2xl flex-1"
             >
@@ -125,7 +125,7 @@ export default function About() {
                       <span className="text-secondary font-mono text-xs">{skill.level}</span>
                     </div>
                     <div className="h-1.5 w-full bg-white/5 rounded-full overflow-hidden">
-                      <motion.div 
+                      <motion.div
                         initial={{ width: 0 }}
                         whileInView={{ width: skill.level }}
                         viewport={{ once: true }}
@@ -139,7 +139,7 @@ export default function About() {
             </motion.div>
 
             {/* Languages */}
-            <motion.div 
+            <motion.div
               variants={itemVariants}
               className="glass-card p-6 rounded-2xl"
             >
@@ -148,8 +148,8 @@ export default function About() {
               </h3>
               <div className="grid grid-cols-2 gap-4">
                 {languages.map((lang) => (
-                  <div 
-                    key={lang.name} 
+                  <div
+                    key={lang.name}
                     className="p-3 rounded-xl bg-white/5 border border-white/5 flex flex-col justify-center hover:bg-white/10 transition-colors duration-200"
                   >
                     <span className="text-sm font-semibold text-white">{lang.name}</span>

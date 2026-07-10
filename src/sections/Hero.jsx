@@ -54,20 +54,19 @@ function AnimatedLine({ children, delay = 0, color = 'text-gray-300' }) {
 
 export default function Hero() {
   const titles = [
-    "Computer Science Engineer",
-    "AI & ML Enthusiast",
-    "Software Developer"
+    "Computer Science Engineer"
+
   ];
 
   return (
     <section id="home" className="min-h-screen pt-24 pb-12 flex flex-col justify-center items-center relative overflow-hidden">
-      
+
       {/* Background glow elements */}
       <div className="absolute top-[20%] left-[10%] w-[300px] h-[300px] rounded-full bg-primary/10 blur-[100px] pointer-events-none" />
       <div className="absolute bottom-[20%] right-[10%] w-[300px] h-[300px] rounded-full bg-secondary/10 blur-[100px] pointer-events-none" />
 
       <div className="max-w-6xl mx-auto px-6 w-full grid grid-col-1 lg:grid-cols-12 gap-12 items-center relative z-10">
-        
+
         {/* Intro Text & Avatar */}
         <div className="lg:col-span-7 flex flex-col gap-6 text-center lg:text-left order-2 lg:order-1">
           <motion.div
@@ -80,9 +79,9 @@ export default function Hero() {
             <div className="relative group w-28 h-28 lg:w-32 lg:h-32 flex-shrink-0">
               <div className="absolute inset-0 rounded-2xl bg-gradient-to-tr from-primary to-secondary opacity-75 blur-md group-hover:blur-xl transition-all duration-300" />
               <div className="w-full h-full rounded-2xl overflow-hidden border-2 border-white/20 relative z-10 glass-card">
-                <img 
-                  src="/images/photo.jpeg" 
-                  alt="Neha M" 
+                <img
+                  src="/images/photo.jpeg"
+                  alt="Neha M"
                   className="w-full h-full object-cover object-top hover:scale-105 transition-transform duration-300"
                 />
               </div>
@@ -108,7 +107,7 @@ export default function Hero() {
               I am a <TypingText texts={titles} />
             </h2>
             <p className="text-base text-gray-400 max-w-xl leading-relaxed">
-              An engineering undergraduate specialized in Computer Science and Engineering from JSS STU. I design and build highly performant web, mobile applications, and AI integrations.
+              An engineering graduate specialized in Computer Science and Engineering from JSS STU. I design and build highly performant web, mobile applications, and AI integrations.
             </p>
           </motion.div>
 
@@ -119,15 +118,15 @@ export default function Hero() {
             transition={{ duration: 0.6, delay: 0.4 }}
             className="flex flex-wrap gap-4 items-center justify-center lg:justify-start mt-2"
           >
-            <a 
-              href="/resume.pdf" 
+            <a
+              href="/resume.pdf"
               download="Neha_M_Resume.pdf"
               className="px-6 py-3 rounded-xl bg-gradient-to-r from-primary to-secondary text-white font-medium flex items-center gap-2 hover:shadow-lg hover:shadow-primary/30 transition-all duration-300 transform hover:-translate-y-1"
             >
               <FaDownload size={15} />
               Download Resume
             </a>
-            <a 
+            <a
               href="#contact"
               className="px-6 py-3 rounded-xl border border-white/10 hover:border-white/20 bg-white/5 hover:bg-white/10 text-white font-medium transition-all duration-300"
             >
@@ -143,27 +142,27 @@ export default function Hero() {
             className="flex items-center gap-5 justify-center lg:justify-start mt-4 text-gray-400"
           >
             <span className="text-xs uppercase tracking-widest text-gray-500 font-mono">Connect:</span>
-            <a 
-              href="https://github.com/nehamadanraj28" 
-              target="_blank" 
-              rel="noreferrer" 
-              className="hover:text-primary transition-colors duration-200"
+            <a
+              href=""
+              target="_blank"
+              rel="noreferrer"
+              className="text-cyan-400 hover:text-cyan-300 transition-colors duration-200"
               aria-label="GitHub"
             >
               <FaGithub size={22} />
             </a>
-            <a 
-              href="https://www.linkedin.com/in/neha-m-8025b0258" 
-              target="_blank" 
-              rel="noreferrer" 
-              className="hover:text-secondary transition-colors duration-200"
+            <a
+              href="www.linkedin.com/in/neha-m-8025b0258"
+              target="_blank"
+              rel="noreferrer"
+              className="text-cyan-400 hover:text-cyan-300 transition-colors duration-200"
               aria-label="LinkedIn"
             >
               <FaLinkedin size={22} />
             </a>
-            <a 
-              href="mailto:nehamadanraj28@gmail.com" 
-              className="hover:text-primary transition-colors duration-200"
+            <a
+              href="mailto:nehamadanraj28@gmail.com"
+              className="text-cyan-400 hover:text-cyan-300 transition-colors duration-200"
               aria-label="Email"
             >
               <FaEnvelope size={22} />
